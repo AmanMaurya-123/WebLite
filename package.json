@@ -1,0 +1,29 @@
+{
+  "name": "weblite",
+  "version": "0.1.0-alpha.1",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run build && node --test dist/weblite.test.js",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  },
+  "bin": {
+    "weblite": "dist/cli.js"
+  },
+  "files": [
+    "dist/ast.js",
+    "dist/lexer.js",
+    "dist/parser.js",
+    "dist/validator.js",
+    "dist/generator.js",
+    "dist/cli.js",
+    "dist/preview.js",
+    "example.wl"
+  ]
+}
