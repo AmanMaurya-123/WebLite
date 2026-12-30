@@ -1,8 +1,7 @@
 {
   "name": "weblite",
   "version": "0.1.0-alpha.1",
-  "description": "",
-  "main": "index.js",
+  "description": "Lightweight language compiling to HTML and CSS",
   "scripts": {
     "test": "npm run build && node --test dist/weblite.test.js",
     "build": "tsc"
@@ -25,5 +24,6 @@
     "dist/cli.js",
     "dist/preview.js",
     "example.wl"
-  ]
+  ],
+  "license": "MIT"
 }
